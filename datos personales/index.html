@@ -115,9 +115,9 @@
     <header class="hero">
       <div class="eyebrow">TP · Visualización de datos personales · 2026</div>
       <h1>¿Dejé de escuchar música<br>o cambié de plataforma?</h1>
-      <p class="dek">De SoundCloud a Spotify y YouTube: una exploración de mis hábitos musicales a partir de mis propios datos.</p>
+      <p class="dek">Una vista de mis habitos musicales en Spotify, SoundCloud y Youtube</p>
       <div class="brand-line" aria-hidden="true"><span class="sc"></span><span class="yt"></span><span class="sp"></span></div>
-      <p class="intro">Empecé este trabajo convencido de que SoundCloud tenía un lugar central en mi consumo de música. Pero al revisar su historial encontré una caída importante. Para entender si estaba escuchando menos o simplemente en otro lugar, incorporé también mis datos de Spotify y YouTube.</p>
+      <p class="intro"> Empece el trabajo poniendo foco unicamente en SoundCloud, pensando que iba a ser mi principal plataforma, pero al revisar su historial encontré una caída importante. Para entender si estaba escuchando menos o en otro lugar revisé mis datos de Spotify y YouTube.</p>
       <nav class="contents" aria-label="Ir a una sección">
         <a href="#evolucion">01 / Evolución</a>
         <a href="#participacion">02 / Plataformas</a>
@@ -129,8 +129,8 @@
     <section class="section" id="evolucion" aria-labelledby="evolucion-titulo">
       <div class="section-header">
         <span class="section-number">01 / La evolución · Flourish</span>
-        <h2 id="evolucion-titulo">La música seguía, pero algo estaba cambiando.</h2>
-        <p class="section-description">El punto de partida fue observar cómo evolucionaban los minutos promedio de escucha por día en cada mes. Una caída en una plataforma no necesariamente implica una caída en toda mi escucha.</p>
+        <h2 id="evolucion-titulo">Cambio de habito.</h2>
+        <p class="section-description">Una caída en una plataforma no necesariamente implica dejar de escuchar musica.</p>
       </div>
       <figure class="viz">
         <div class="viz-area viz-flourish">
@@ -168,14 +168,14 @@
           <a class="source-link" href="https://datawrapper.dwcdn.net/AhvT7/1/" target="_blank" rel="noopener noreferrer">Abrir en Datawrapper ↗</a>
         </div>
       </figure>
-      <p class="transition">El cambio entre plataformas también despertó otra curiosidad: ¿las uso en los mismos momentos, o cada una tiene su propio lugar en mi semana?</p>
+      <p class="transition"></p>
     </section>
 
     <section class="section" id="habitos" aria-labelledby="habitos-titulo">
       <div class="section-header">
         <span class="section-number">03 / Los hábitos · Tableau</span>
         <h2 id="habitos-titulo">¿En qué momentos escucho música?</h2>
-        <p class="section-description">Los mapas de calor muestran qué días y horarios concentran más escucha. Podés cambiar los meses en cada gráfico y, en el combinado, seleccionar distintas plataformas. Pasá el cursor por una celda para ver sus valores.</p>
+        <p class="section-description">Los mapas de calor muestran qué días y horarios concentran más escucha en funcion de la plataforma. Pasá el cursor por una celda para ver sus valores.</p>
       </div>
       <figure class="viz">
         <div class="viz-area viz-tableau">
@@ -192,7 +192,7 @@
           <a class="source-link" href="https://public.tableau.com/app/profile/ale.ale3199/viz/Miconsumodemusica/Dashboard1" target="_blank" rel="noopener noreferrer">Abrir dashboard en Tableau ↗</a>
         </div>
       </figure>
-      <p class="transition">No solo cambió dónde escuchaba música. También quise explorar si mis artistas favoritos variaban según la plataforma.</p>
+      <p class="transition">  </p>
     </section>
 
     <section class="section" id="artistas" aria-labelledby="artistas-titulo">
@@ -214,16 +214,7 @@
       </figure>
     </section>
 
-    <section class="ending" aria-labelledby="cierre-titulo">
-      <span class="section-number">Lo que me llevo</span>
-      <h2 id="cierre-titulo">Una sola plataforma no contaba toda la historia.</h2>
-      <p>Lo que parecía una pérdida de actividad en SoundCloud resultó ser una oportunidad para mirar mis hábitos completos: cómo se distribuyó mi tiempo entre plataformas, en qué momentos las usé y qué artistas aparecieron en cada una.</p>
-      <details class="method">
-        <summary>Sobre los datos y las estimaciones</summary>
-        <p>Período comparable: enero a noviembre de 2026. Spotify aporta tiempos de reproducción registrados. Para SoundCloud se estimaron 10 minutos por evento de escucha; para YouTube se estimaron 5 o 60 minutos según el tipo de contenido. Por eso las comparaciones de duración son orientativas, no mediciones homogéneas. Los datos se limpiaron y consolidaron en PostgreSQL antes de visualizarlos.</p>
-      </details>
-    </section>
-
+   
     <footer class="footer">
       <p>Visualización de datos personales · 2026</p>
       <p>Fuentes: historiales personales de SoundCloud, YouTube y Spotify · Herramientas: Flourish, Datawrapper, Tableau y RAWGraphs</p>
