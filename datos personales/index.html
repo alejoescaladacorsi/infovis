@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Un recorrido visual por mis hábitos musicales durante 2026 a través de SoundCloud, YouTube y Spotify.">
+  <meta name="theme-color" content="#fbfbf9">
+  <title>¿Dejé de escuchar música o cambié de plataforma? | Datos personales</title>
+  <style>
+    :root {
+      --bg: #fbfbf9;
+      --ink: #1b1d1e;
+      --muted: #646d70;
+      --accent: #227777;
+      --line: #e4e7e4;
+      --soundcloud: #ff5500;
+      --youtube: #ff0000;
+      --spotify: #1db954;
+      /* Si Tableau queda cortado o deja demasiado blanco, ajustar este valor. */
+      --tableau-height: 2150px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.55;
+    }
+    a { color: inherit; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .page { width: min(100% - 96px, 1370px); margin: 0 auto; }
+    .hero { padding: 70px 0 58px; }
+    .eyebrow, .section-number, .footer-label {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: .095em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 1080px;
+      font-size: clamp(42px, 5vw, 70px);
+      letter-spacing: -.055em;
+      line-height: 1.07;
+      margin: 15px 0 19px;
+      font-weight: 790;
+    }
+    .dek { max-width: 870px; color: #3f4648; font-size: 21px; line-height: 1.5; margin-bottom: 18px; }
+    .intro { max-width: 820px; color: var(--muted); font-size: 16px; line-height: 1.75; margin-bottom: 25px; }
+    .brand-line { display: flex; gap: 5px; width: 125px; height: 5px; margin: 0 0 30px; }
+    .brand-line span { flex: 1; }
+    .brand-line .sc { background: var(--soundcloud); }
+    .brand-line .yt { background: var(--youtube); }
+    .brand-line .sp { background: var(--spotify); }
+    .contents { display: flex; flex-wrap: wrap; gap: 10px 23px; border-top: 1px solid var(--line); padding-top: 22px; }
+    .contents a { color: #4d5b60; text-decoration: none; font-size: 13px; font-weight: 700; }
+    .contents a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+    .section { border-top: 1px solid var(--line); padding: 60px 0 68px; scroll-margin-top: 20px; }
+    .section-header { margin-bottom: 25px; }
+    .section-number { display: block; margin-bottom: 13px; }
+    h2 { max-width: 970px; font-size: clamp(28px, 3vw, 40px); line-height: 1.2; letter-spacing: -.038em; font-weight: 760; margin-bottom: 13px; }
+    .section-description { max-width: 820px; font-size: 16px; line-height: 1.7; color: var(--muted); margin-bottom: 0; }
+    .viz { margin: 0; width: 100%; }
+    .viz-area { width: 100%; overflow: hidden; background: #fff; }
+    .viz-flourish { min-height: 505px; }
+    .flourish-embed { width: 100%; min-height: 480px; }
+    .viz-datawrapper { min-height: 520px; }
+    #datawrapper-vis-AhvT7 { min-height: 520px; }
+    .viz-tableau { background: white; }
+    .tableau-frame { display: block; width: 100%; height: var(--tableau-height); border: 0; background: white; }
+    .viz-raw { background: #fff; }
+    .raw-svg { display: block; width: 100%; height: 790px; border: 0; }
+    .figure-bottom { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+    figcaption { color: #788184; font-size: 12px; line-height: 1.5; }
+    .source-link { color: var(--accent); font-size: 12px; font-weight: 650; text-decoration: none; white-space: nowrap; }
+    .source-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .transition {
+      margin: 31px 0 0;
+      max-width: 850px;
+      padding-left: 18px;
+      border-left: 3px solid #cadfdb;
+      color: #405052;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .ending { padding: 62px 0 24px; border-top: 1px solid var(--line); }
+    .ending h2 { font-size: 31px; }
+    .ending p { max-width: 810px; color: #4a5355; line-height: 1.75; }
+    .method { max-width: 900px; margin: 30px 0 0; border-top: 1px solid var(--line); padding: 17px 0; }
+    .method summary { cursor: pointer; color: #4e5d5f; font-weight: 700; font-size: 14px; }
+    .method p { color: var(--muted); font-size: 14px; margin: 12px 0 0; }
+    .footer { margin-top: 65px; border-top: 1px solid var(--line); padding: 24px 0 60px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; }
+    .footer p { font-size: 12px; color: var(--muted); margin: 0; }
+    .footer a { text-underline-offset: 3px; }
+    @media (max-width: 850px) {
+      .page { width: min(100% - 36px, 1370px); }
+      .hero { padding: 48px 0 36px; }
+      .section { padding: 40px 0 46px; }
+      .dek { font-size: 18px; }
+      .intro { font-size: 15px; }
+      .raw-svg { height: 580px; }
+      .viz-flourish, .flourish-embed { min-height: 400px; }
+      .viz-datawrapper, #datawrapper-vis-AhvT7 { min-height: 470px; }
+      .tableau-frame { height: 2000px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="eyebrow">TP · Visualización de datos personales · 2026</div>
+      <h1>¿Dejé de escuchar música<br>o cambié de plataforma?</h1>
+      <p class="dek">De SoundCloud a Spotify y YouTube: una exploración de mis hábitos musicales a partir de mis propios datos.</p>
+      <div class="brand-line" aria-hidden="true"><span class="sc"></span><span class="yt"></span><span class="sp"></span></div>
+      <p class="intro">Empecé este trabajo convencido de que SoundCloud tenía un lugar central en mi consumo de música. Pero al revisar su historial encontré una caída importante. Para entender si estaba escuchando menos o simplemente en otro lugar, incorporé también mis datos de Spotify y YouTube.</p>
+      <nav class="contents" aria-label="Ir a una sección">
+        <a href="#evolucion">01 / Evolución</a>
+        <a href="#participacion">02 / Plataformas</a>
+        <a href="#habitos">03 / Horarios</a>
+        <a href="#artistas">04 / Artistas</a>
+      </nav>
+    </header>
+
+    <section class="section" id="evolucion" aria-labelledby="evolucion-titulo">
+      <div class="section-header">
+        <span class="section-number">01 / La evolución · Flourish</span>
+        <h2 id="evolucion-titulo">La música seguía, pero algo estaba cambiando.</h2>
+        <p class="section-description">El punto de partida fue observar cómo evolucionaban los minutos promedio de escucha por día en cada mes. Una caída en una plataforma no necesariamente implica una caída en toda mi escucha.</p>
+      </div>
+      <figure class="viz">
+        <div class="viz-area viz-flourish">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/31216618">
+            <script src="https://public.flourish.studio/resources/embed.js"></script>
+            <noscript>
+              <a href="https://public.flourish.studio/visualisation/31216618/">
+                Ver gráfico interactivo de Flourish
+              </a>
+            </noscript>
+          </div>
+        </div>
+        <div class="figure-bottom">
+          <figcaption>Promedio de minutos diarios por mes · Enero–noviembre de 2026.</figcaption>
+          <a class="source-link" href="https://public.flourish.studio/visualisation/31216618/" target="_blank" rel="noopener noreferrer">Abrir en Flourish ↗</a>
+        </div>
+      </figure>
+      <p class="transition">La pregunta dejó de ser cuánto había caído SoundCloud y pasó a ser cuánto espacio estaban ganando las otras plataformas.</p>
+    </section>
+
+    <section class="section" id="participacion" aria-labelledby="participacion-titulo">
+      <div class="section-header">
+        <span class="section-number">02 / El reparto · Datawrapper</span>
+        <h2 id="participacion-titulo">¿Cómo se repartió mi tiempo entre plataformas?</h2>
+        <p class="section-description">Cada columna representa el 100% del tiempo de escucha de un mes. Así se ve el cambio en la participación relativa de SoundCloud, YouTube y Spotify, independientemente del volumen total de ese mes.</p>
+      </div>
+      <figure class="viz">
+        <div class="viz-area viz-datawrapper">
+          <div id="datawrapper-vis-AhvT7" style="min-height:520px"></div>
+          <script type="text/javascript" defer src="https://datawrapper.dwcdn.net/AhvT7/embed.js" charset="utf-8" data-target="#datawrapper-vis-AhvT7"></script>
+          <noscript><a href="https://datawrapper.dwcdn.net/AhvT7/1/">Ver gráfico de Datawrapper</a></noscript>
+        </div>
+        <div class="figure-bottom">
+          <figcaption>Participación porcentual mensual · Cada mes suma 100%.</figcaption>
+          <a class="source-link" href="https://datawrapper.dwcdn.net/AhvT7/1/" target="_blank" rel="noopener noreferrer">Abrir en Datawrapper ↗</a>
+        </div>
+      </figure>
+      <p class="transition">El cambio entre plataformas también despertó otra curiosidad: ¿las uso en los mismos momentos, o cada una tiene su propio lugar en mi semana?</p>
+    </section>
+
+    <section class="section" id="habitos" aria-labelledby="habitos-titulo">
+      <div class="section-header">
+        <span class="section-number">03 / Los hábitos · Tableau</span>
+        <h2 id="habitos-titulo">¿En qué momentos escucho música?</h2>
+        <p class="section-description">Los mapas de calor muestran qué días y horarios concentran más escucha. Podés cambiar los meses en cada gráfico y, en el combinado, seleccionar distintas plataformas. Pasá el cursor por una celda para ver sus valores.</p>
+      </div>
+      <figure class="viz">
+        <div class="viz-area viz-tableau">
+          <iframe
+            class="tableau-frame"
+            title="Hábitos musicales: mapas de calor de SoundCloud, YouTube, Spotify y escucha combinada"
+            src="https://public.tableau.com/views/Miconsumodemusica/Dashboard1?:showVizHome=no&amp;:embed=yes&amp;:tabs=no&amp;:toolbar=no"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="figure-bottom">
+          <figcaption>Minutos promedio por día de semana y franja horaria · Los filtros de meses son independientes.</figcaption>
+          <a class="source-link" href="https://public.tableau.com/app/profile/ale.ale3199/viz/Miconsumodemusica/Dashboard1" target="_blank" rel="noopener noreferrer">Abrir dashboard en Tableau ↗</a>
+        </div>
+      </figure>
+      <p class="transition">No solo cambió dónde escuchaba música. También quise explorar si mis artistas favoritos variaban según la plataforma.</p>
+    </section>
+
+    <section class="section" id="artistas" aria-labelledby="artistas-titulo">
+      <div class="section-header">
+        <span class="section-number">04 / Los artistas · RAWGraphs</span>
+        <h2 id="artistas-titulo">¿A quiénes escuché más en cada plataforma?</h2>
+        <p class="section-description">En este treemap, cada rectángulo representa a un artista y su tamaño depende de los minutos de escucha. Se muestran los 15 artistas principales de cada plataforma.</p>
+      </div>
+      <figure class="viz">
+        <div class="viz-area viz-raw">
+          <object class="raw-svg" type="image/svg+xml" data="./Top%2015%20Artistas.svg" aria-label="Treemap vectorial de los 15 artistas más escuchados por plataforma">
+            <p>No se pudo cargar el SVG. <a href="./Top%2015%20Artistas.svg">Abrir el treemap de artistas</a>.</p>
+          </object>
+        </div>
+        <div class="figure-bottom">
+          <figcaption>Top 15 de artistas por plataforma · Los tamaños no representan el consumo total de cada plataforma.</figcaption>
+          <a class="source-link" href="./Top%2015%20Artistas.svg" target="_blank" rel="noopener noreferrer">Abrir SVG original ↗</a>
+        </div>
+      </figure>
+    </section>
+
+    <section class="ending" aria-labelledby="cierre-titulo">
+      <span class="section-number">Lo que me llevo</span>
+      <h2 id="cierre-titulo">Una sola plataforma no contaba toda la historia.</h2>
+      <p>Lo que parecía una pérdida de actividad en SoundCloud resultó ser una oportunidad para mirar mis hábitos completos: cómo se distribuyó mi tiempo entre plataformas, en qué momentos las usé y qué artistas aparecieron en cada una.</p>
+      <details class="method">
+        <summary>Sobre los datos y las estimaciones</summary>
+        <p>Período comparable: enero a noviembre de 2026. Spotify aporta tiempos de reproducción registrados. Para SoundCloud se estimaron 10 minutos por evento de escucha; para YouTube se estimaron 5 o 60 minutos según el tipo de contenido. Por eso las comparaciones de duración son orientativas, no mediciones homogéneas. Los datos se limpiaron y consolidaron en PostgreSQL antes de visualizarlos.</p>
+      </details>
+    </section>
+
+    <footer class="footer">
+      <p>Visualización de datos personales · 2026</p>
+      <p>Fuentes: historiales personales de SoundCloud, YouTube y Spotify · Herramientas: Flourish, Datawrapper, Tableau y RAWGraphs</p>
+    </footer>
+  </main>
+</body>
+</html>
